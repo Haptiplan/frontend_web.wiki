@@ -24,6 +24,6 @@ We do code mostly in English. Here is Why:
 * Avoid long lines. It is easier for humans to read blocks of lines that are horizontally short and vertically long.
 * Use indentation to mark the beginning and end of control structures. Specify the code between them (Tips: There is a Plugin in VS code called Prettier that makes it automatically)
 
-## Data Names
+## File and folder names
 
-We want all data names complety in lower case and without any special chars.
+We want all file and folder names complety in lower case and without any special chars.
